@@ -6,6 +6,8 @@ async function loadRelease() {
 
   document.getElementById("release-version").innerText = data.version;
   document.getElementById("release-desc").innerText = data.desc;
+  document.getElementById("date-released").innerText =
+    "Date Released: " + data.datereleased;
 }
 
 document.addEventListener("DOMContentLoaded", loadRelease);
