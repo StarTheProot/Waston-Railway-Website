@@ -1,34 +1,27 @@
-<!doctype html>
-<html>
-    <script src="config.js"></script>
-    <script src="admin.js"></script>
-    <head>
-        <title>Admin Panel</title>
-        <link rel="stylesheet" href="style.css" />
-    </head>
-    <body>
-        <div class="container">
-            <h2>Admin - Publish Release</h2>
+<link rel="stylesheet" href="style.css" />
+<div class="container">
+    <div class="admin-wrapper">
+        <div class="card">
+            <h3 class="card-title">Release Template</h3>
+            <p class="card-description">
+                Copy a ready-to-use release JSON template
+            </p>
 
-            <div class="form-group">
-                <label class="form-label">Version</label>
-                <input class="form-input" id="version" placeholder="v1.0.0" />
-            </div>
-
-            <div class="form-group">
-                <label class="form-label">Description</label>
-                <textarea
-                    class="form-textarea"
-                    id="desc"
-                    placeholder="Release notes..."
-                ></textarea>
-            </div>
-
-            <button class="btn btn-primary" onclick="publishRelease()">
-                Publish
+            <button class="btn btn-primary" onclick="copyTemplate()">
+                Copy Release Template
             </button>
         </div>
+    </div>
+</div>
 
-        <script src="admin.js"></script>
-    </body>
-</html>
+<script>
+    function copyTemplate() {
+        const template = {
+            version: "v1.0.0",
+            desc: "Describe changes here",
+        };
+
+        navigator.clipboard.writeText(JSON.stringify(template, null, 2));
+        alert("Copied!");
+    }
+</script>

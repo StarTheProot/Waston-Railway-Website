@@ -657,3 +657,15 @@ html {
     gap: var(--space-4);
     display: flex;
 }
+
+.admin-wrapper {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertical center */
+    align-items: center; /* horizontal center */
+
+    gap: var(--space-6);
+    padding: var(--space-6);
+}
