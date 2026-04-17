@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+    <script src="config.js"></script>
+    <script src="admin.js"></script>
+    <head>
+        <title>Admin Panel</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <h2>Admin - Publish Release</h2>
+
+            <div class="form-group">
+                <label class="form-label">Version</label>
+                <input class="form-input" id="version" placeholder="v1.0.0" />
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Description</label>
+                <textarea
+                    class="form-textarea"
+                    id="desc"
+                    placeholder="Release notes..."
+                ></textarea>
+            </div>
+
+            <button class="btn btn-primary" onclick="publishRelease()">
+                Publish
+            </button>
+        </div>
+
+        <script src="admin.js"></script>
+    </body>
+</html>
