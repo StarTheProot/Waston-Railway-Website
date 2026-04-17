@@ -1,12 +1,14 @@
 <!doctype html>
 <html>
-    <script src="config.js"></script>
-    <script src="index.js"></script>
     <head>
         <title>Waston Railway</title>
 
         <link rel="stylesheet" href="style.css" />
+
+        <script src="config.js" defer></script>
+        <script src="index.js" defer></script>
     </head>
+
     <body>
         <div class="heading-sticky flex">
             <div class="nav-brand">
@@ -17,60 +19,67 @@
                 <a href="index.html" class="nav-link active">Home</a>
                 <a href="subscribe.html" class="nav-link">Subscribe</a>
                 <a href="ourfleet.html" class="nav-link">Our Fleet</a>
+                <a href="contactus.html" class="nav-link">Contact Us</a>
                 <a href="admin.html" class="nav-link">Admin</a>
             </div>
         </div>
-        <div class="card">
-            <div class="flex-between">
-                <div>
-                    <h3 class="card-title m-0">Current Release</h3>
-                    <p class="card-description m-0">Latest stable version</p>
-                    <p class="text-muted m-0" id="date-released"></p>
+
+        <main>
+            <div class="card">
+                <div class="flex-between">
+                    <div>
+                        <h3 class="card-title m-0">Current Release</h3>
+                        <p class="card-description m-0">
+                            Latest stable version
+                        </p>
+                        <p class="text-muted m-0" id="date-released"></p>
+                    </div>
+
+                    <span class="badge badge-success" id="release-version">
+                        v0.0.0
+                    </span>
                 </div>
 
-                <span class="badge badge-success" id="release-version"
-                    >v0.0.0</span
-                >
+                <p class="mt-4 text-muted" id="release-desc"></p>
             </div>
 
-            <p class="mt-4 text-muted" id="release-desc"></p>
+            <div class="container py-4">
+                <h1 class="mb-4">Welcome</h1>
+                <p class="text-regular">
+                    Welcome to the Waston Railway Website
+                </p>
+            </div>
 
-            <script src="home.js"></script>
-        </div>
-        <div class="container py-4">
-            <h1 class="mb-4">Welcome</h1>
-            <p class="text-regular">Welcome to the Waston Railway Website</p>
-        </div>
-        <div class="container py-4">
-            <h1 class="mb-4">What is Waston Railway?</h1>
-            <p class="text-regular">
-                Waston Railway is a game based on the UK signalling system and
-                trains, with some Australian influences.
-            </p>
-        </div>
-        <div class="container py-4">
-            <h1 class="mb-4">When will Waston Railway be released?</h1>
-            <p class="text-regular">
-                Waston Railway is currently in development and we are hoping to
-                see the game released in late 2026
-            </p>
-        </div>
-        <div class="container py-4">
-            <h1 class="mb-4">Subscribe to notices</h1>
-            <p class="text-regular">
-                Subscribe to notices, sneak peak, and game updates!
-            </p>
-            <a href="subscribe.html">
-                <button class="btn btn-primary">Subscribe</button>
-            </a>
-        </div>
-        <div class="container py-4">
-            <h1 class="mb-4">Our Trains</h1>
-            <p class="text-regular">See all the trains we have ingame</p>
-            <a href="ourfleet.html">
-                <button class="btn btn-primary">Our Fleet</button>
-            </a>
-        </div>
-        <script src="index.js"></script>
+            <div class="container py-4">
+                <h1 class="mb-4">What is Waston Railway?</h1>
+                <p class="text-regular">
+                    Waston Railway is a game based on the UK signalling system
+                    and trains, with some Australian influences.
+                </p>
+            </div>
+
+            <div class="container py-4">
+                <h1 class="mb-4">When will Waston Railway be released?</h1>
+                <p class="text-regular">
+                    Waston Railway is currently in development and we are hoping
+                    to see the game released in late 2026
+                </p>
+            </div>
+
+            <div class="container py-4">
+                <h1 class="mb-4">Subscribe to notices</h1>
+                <p class="text-regular">
+                    Subscribe to notices, sneak peak, and game updates!
+                </p>
+                <a href="subscribe.html">
+                    <button class="btn btn-primary">Subscribe</button>
+                </a>
+            </div>
+        </main>
+
+        <div id="footer"></div>
+
+        <script src="layout.js"></script>
+        <script src="home.js"></script>
     </body>
 </html>

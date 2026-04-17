@@ -699,3 +699,116 @@ html {
     object-fit: cover;
     border-radius: var(--radius-md);
 }
+
+.footer-sticky {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: var(--color-bg);
+    padding: var(--space-4) var(--space-6);
+
+    border-bottom: 1px solid var(--color-border);
+
+    backdrop-filter: blur(8px);
+}
+
+/* ============================================
+   Footer
+   ============================================ */
+
+.footer {
+    background: var(--color-bg-muted);
+    color: var(--color-text-muted);
+    margin-top: auto;
+    padding: var(--space-8) 0;
+    border-top: 1px solid var(--color-border);
+}
+
+.footer-brand {
+    margin-bottom: var(--space-6);
+}
+
+.footer-brand h3 {
+    color: var(--color-text);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-8);
+}
+
+.footer-column h5 {
+    margin-bottom: var(--space-3);
+    color: var(--color-text);
+}
+
+.footer-column a {
+    display: block;
+    color: var(--color-text-muted);
+    text-decoration: none;
+    margin-bottom: var(--space-2);
+    transition: color var(--transition-fast);
+}
+
+.footer-column a:hover {
+    color: var(--color-primary);
+}
+
+/* Sticky footer layout */
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+    }
+}
+
+.info-card {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "title title"
+        "info info"
+        "badge button";
+
+    gap: var(--space-4);
+    align-items: start;
+}
+
+/* Areas */
+.card-title-area {
+    grid-area: title;
+}
+
+.card-info-area {
+    grid-area: info;
+    color: var(--color-text-muted);
+}
+
+.card-badge-area {
+    grid-area: badge;
+    align-self: end;
+}
+
+.card-button-area {
+    grid-area: button;
+    justify-self: end;
+    align-self: end;
+}
+
+/* Optional spacing tweaks */
+.card-info-area p {
+    margin: 0;
+}
